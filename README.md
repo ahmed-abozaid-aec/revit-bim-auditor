@@ -1,7 +1,7 @@
 # BIM Auditor
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square)
-![Revit API 2024+](https://img.shields.io/badge/Revit%20API-2024%2B-186BFF?style=flat-square)
+![Revit API 2024](https://img.shields.io/badge/Revit%20API-2024-186BFF?style=flat-square)
 ![TaskDialog](https://img.shields.io/badge/UI-TaskDialog-5C2D91?style=flat-square)
 ![CSV](https://img.shields.io/badge/output-CSV-217346?style=flat-square)
 
@@ -75,7 +75,7 @@ After **Fix missing Mark and Comments**, W1 gets `AUDIT-FIX-1153`, W2 gets `AUDI
 ## Safe-fix mode
 
 - Fills a value only when it is empty, so existing Marks and Comments are never overwritten.
-- New Marks continue after the highest `AUDIT-FIX-` number already in the model, so a second run never repeats a Mark.
+- New Marks continue after the highest `AUDIT-FIX-` number already on a wall, so a second run never repeats a Mark.
 - Skips a parameter that is missing, read-only or not text, and counts only the values it really wrote.
 - All fixes run in one transaction named `BIM Auditor Safe Fixes`, so one Undo removes them all.
 - If Revit does not commit the transaction, the report says `Fixes applied: 0` and the model is unchanged.
@@ -139,7 +139,7 @@ The last rows after the second run: W1 to W3 in orange and the new wall in green
 - Stacked walls get no special handling and were not tested.
 - The report lists the first 10 walls with issues. The CSV has them all.
 - The Rooms count in the overview includes unplaced rooms.
-- Revit 2024 and later. The command runs from Add-Ins › External Tools; there is no ribbon tab.
+- Built for and tested in Revit 2024 only. The command runs from Add-Ins › External Tools; there is no ribbon tab.
 - There are no automated tests. It was checked by a recorded run in Revit 2024 on 14 December 2026. The run did not cover a model with no issues, a read-only parameter, a change that Revit refuses to commit, no open document, `Cancel` in the Groups message, or stacked walls.
 
 ---

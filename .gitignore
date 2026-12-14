@@ -1,0 +1,15 @@
+# Source-free showcase allowlist. Review media before adding it.
+*
+!*/
+!.gitignore
+!README.md
+!**/README.md
+!**/.gitkeep
+!**/evidence/screenshots/*.png
+!**/evidence/screenshots/*.jpg
+!**/evidence/screenshots/*.jpeg
+!**/evidence/screenshots/*.webp
+!**/evidence/screenshots/*.gif
+!**/evidence/demo/*.mp4
+!**/evidence/demo/*.webm
+!**/evidence/demo/*.mov

@@ -27,7 +27,7 @@ Walls often reach a model check with an empty Mark, empty Comments or an unconne
 - Shows how many issues of each type it found, then lets you choose **Fix missing Mark and Comments** or **Report only**. Closing the dialog cancels the run.
 - In fix mode, fills only the missing Marks and Comments, in one transaction that is one Undo step. Height issues are reported, never changed.
 - Shows a report with the model overview, the issue counts and up to 10 walls with their issues.
-- Writes one CSV row per wall, with the size, the current values and one Yes/No column per issue.
+- Writes one CSV row per wall, with the size, the current values and one Yes/No column per check.
 - Selects the walls with issues in Revit when it finishes, so Isolate shows them at once.
 
 ![The choice dialog: issue counts by type and the two options](evidence/screenshots/auditor-choice.png)

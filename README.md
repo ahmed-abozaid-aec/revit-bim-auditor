@@ -13,7 +13,7 @@ Checks every wall in a Revit model for missing data, fills the safe gaps on requ
 
 **[▶ Watch the demo clip](evidence/demo/auditor-demo.mp4)** (22 seconds, silent): the issue counts, report-only mode, and the flagged walls selected and isolated.
 
-**[Read the full case study](https://ahmed20abozaid24-sudo.github.io/bim-auditor/)** on the portfolio website.
+**[Read the full case study](https://ahmed-abozaid-aec.github.io/bim-auditor/)** on the portfolio website.
 
 **[Watch the full walkthrough on YouTube](https://youtu.be/mRUvMwLQIA8)** (1:54, 4K, silent, with on-screen notes).
 
@@ -144,4 +144,4 @@ The last rows after the second run: W1 to W3 in orange and the new wall in green
 
 ---
 
-[Ahmed Abozaid](https://github.com/ahmed20abozaid24-sudo) · BIM Developer · [Portfolio](https://ahmed20abozaid24-sudo.github.io/) · Project documentation only. Source code is not included.
+[Ahmed Abozaid](https://github.com/ahmed-abozaid-aec) · BIM Developer · [Portfolio](https://ahmed-abozaid-aec.github.io/) · Project documentation only. Source code is not included.

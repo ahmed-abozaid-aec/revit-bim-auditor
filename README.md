@@ -11,11 +11,11 @@ Checks every wall in a Revit model for missing data, fills the safe gaps on requ
 
 ![One click in Revit: the issue counts, the report, and the flagged walls selected in the model](evidence/screenshots/auditor-demo.gif)
 
-**[▶ Watch the demo clip](evidence/demo/auditor-demo.mp4)** (22 seconds, silent): the issue counts, report-only mode, and the flagged walls selected and isolated.
+**[▶ Watch the 2-minute walkthrough on YouTube](https://youtu.be/mRUvMwLQIA8)**: the issue counts, report-only mode, the safe fix, walls inside Groups, the Undo list and a second run.
 
 **[Read the full case study](https://ahmed-abozaid-aec.github.io/bim-auditor/)** on the portfolio website.
 
-**[Watch the full walkthrough on YouTube](https://youtu.be/mRUvMwLQIA8)** (1:54, 4K, silent, with on-screen notes).
+*Short version: [22-second demo clip](evidence/demo/auditor-demo.mp4).*
 
 ## The problem
 

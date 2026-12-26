@@ -106,7 +106,7 @@ The last rows after the second run: W1 to W3 in orange and the new wall in green
 | Case | What happens |
 |---|---|
 | No issues in the model | The report opens directly, with no choice to make |
-| The choice dialog is closed | The run is cancelled: no fixes, no CSV, no report |
+| The choice dialog is closed | The run is canceled: no fixes, no CSV, no report |
 | A Mark or Comments parameter is read-only or missing | It is skipped and not counted as a fix |
 | A second run on the same model | Marks continue the numbering: in the demo the next wall got `AUDIT-FIX-1155` |
 | Some walls are inside Groups | Revit stops the fix and asks for `Ungroup` or `Cancel` (see Limits) |

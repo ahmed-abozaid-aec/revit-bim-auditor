@@ -140,7 +140,7 @@ The last rows after the second run: W1 to W3 in orange and the new wall in green
 - The report lists the first 10 walls with issues. The CSV has them all.
 - The Rooms count in the overview includes unplaced rooms.
 - Built for and tested in Revit 2024 only. The command runs from Add-Ins › External Tools; there is no ribbon tab.
-- There are no automated tests. It was checked by a recorded run in Revit 2024 on 14 December 2026. The run did not cover a model with no issues, a read-only parameter, a change that Revit refuses to commit, no open document, `Cancel` in the Groups message, or stacked walls.
+- There are no automated tests. It was checked by a recorded run in Revit 2024. The run did not cover a model with no issues, a read-only parameter, a change that Revit refuses to commit, no open document, `Cancel` in the Groups message, or stacked walls.
 
 ---
 
